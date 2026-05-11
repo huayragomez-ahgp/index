@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cena de Compromiso | Huascar & Huayra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Paleta Eucalipto Baby Blue y Plata */
+            --euca-light: #d8e2df;
+            --euca-mid: #9db2a9;
+            --euca-dark: #6b827a;
+            --euca-blue: #8aa3a3;
+            --silver: #c0c0c0;
+            --silver-dark: #a8a8a8;
+            --text-main: #2d3735;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f2f5f4;
+            color: var(--text-main);
+        }
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .text-euca-dark { color: var(--euca-dark); }
+        .text-euca-mid { color: var(--euca-mid); }
+        
+        .invitation-card {
+            background-color: #ffffff;
+            box-shadow: 0 10px 40px rgba(107, 130, 122, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Detalles botánicos y Cintas */
+        .decoration-top {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            width: 200px;
+            opacity: 0.9;
+            pointer-events: none;
+            z-index: 5;
+        }
+        .decoration-bottom {
+            position: absolute;
+            bottom: -20px;
+            right: -10px;
+            width: 220px;
+            transform: rotate(180deg);
+            opacity: 0.9;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .btn-primary {
+            background-color: var(--euca-dark);
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: var(--euca-blue);
+            transform: translateY(-2px);
+        }
+        
+        .btn-outline {
+            border: 1px solid var(--euca-mid);
+            color: var(--euca-dark);
+            transition: all 0.3s ease;
+        }
+
+        .divider {
+            height: 1px;
+            width: 60px;
+            background-color: var(--euca-mid);
+            margin: 1.5rem auto;
+        }
+
+        /* Efecto de brillo plateado para las cintas */
+        .silver-gradient {
+            stop-color: #e8e8e8;
+        }
+        .silver-mid {
+            stop-color: #b0b0b0;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4 sm:p-6">
+
+    <div class="invitation-card max-w-md w-full rounded-2xl p-8 sm:p-12 text-center border border-gray-100">
+        
+        <!-- Decoración Superior: Eucalipto + Cintas Plateadas -->
+        <svg class="decoration-top" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" class="silver-gradient" />
+                    <stop offset="50%" class="silver-mid" />
+                    <stop offset="100%" class="silver-gradient" />
+                </linearGradient>
+            </defs>
+            <path d="M0,50 Q50,40 100,80 T200,60" fill="none" stroke="url(#silverGrad)" stroke-width="4" opacity="0.6"/>
+            <path d="M0,70 Q60,60 110,100 T200,80" fill="none" stroke="url(#silverGrad)" stroke-width="2" opacity="0.4"/>
+            
+            <g fill="#9db2a9" opacity="0.8">
+                <circle cx="40" cy="30" r="15" />
+                <circle cx="75" cy="45" r="18" />
+                <circle cx="110" cy="70" r="16" />
+                <circle cx="50" cy="70" r="14" fill="#8aa3a3" />
+                <circle cx="85" cy="95" r="17" fill="#8aa3a3" />
+            </g>
+        </svg>
+
+        <div class="relative z-10 pt-8 pb-4">
+            <p class="text-sm tracking-[0.2em] text-euca-dark uppercase mb-4 font-light">Cena de Compromiso</p>
+            
+            <h1 class="font-serif text-5xl sm:text-6xl text-euca-dark mb-2 leading-tight">
+                Huascar <br>
+                <span class="text-3xl italic text-euca-mid">&</span> <br>
+                Huayra
+            </h1>
+            
+            <div class="divider"></div>
+
+            <p class="text-sm font-light text-gray-600 leading-relaxed px-4 mb-8">
+                Tenemos la inmensa alegría de invitarte a compartir con nosotros este momento tan especial en el que daremos el siguiente paso en nuestra historia.
+            </p>
+
+            <div class="space-y-6">
+                <!-- Fecha y Hora -->
+                <div>
+                    <h3 class="font-serif text-2xl text-euca-dark mb-1">¿Cuándo?</h3>
+                    <p class="font-light text-sm uppercase tracking-wide text-gray-700">Sábado 16 de Mayo</p>
+                    <p class="font-light text-sm text-gray-500">5:00 p.m.</p>
+                </div>
+
+                <!-- Lugar -->
+                <div>
+                    <h3 class="font-serif text-2xl text-euca-dark mb-1">¿Dónde?</h3>
+                    <p class="font-light text-sm tracking-wide text-gray-700">Restaurante Tirani</p>
+                    <p class="font-light text-xs text-gray-500 mb-3">Cochabamba</p>
+                    
+                    <a href="https://maps.app.goo.gl/uvEPmc5xHDfFFuJH9" target="_blank" class="inline-block btn-outline rounded-full px-5 py-2 text-xs uppercase tracking-wider font-medium">
+                        <span class="flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            Ver Ubicación
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Código de Vestimenta -->
+                <div class="bg-[#f8faf9] p-4 rounded-lg border border-[#e2e8e6] mt-4">
+                    <h3 class="font-serif text-xl text-euca-dark mb-2">Código de Vestimenta</h3>
+                    <p class="font-medium text-sm text-gray-700 uppercase tracking-wide">Semi Formal</p>
+                    <p class="font-light text-xs text-gray-500 mt-2 italic">
+                        * El lugar es abierto y puede hacer frío en el lugar. Te recomendamos traer ropa abrigada para disfrutar cómodamente.
+                    </p>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Confirmación de Asistencia -->
+            <div class="mt-8">
+                <p class="font-serif text-xl text-euca-dark mb-2">RSVP</p>
+                <p class="font-light text-xs text-gray-600 mb-6 px-2">
+                    Por favor, confirma tu asistencia a más tardar el <br>
+                    <strong class="font-medium">miércoles 13 de mayo a las 23:30</strong>.
+                </p>
+                
+                <a href="https://wa.me/59170351547?text=¡Hola!%20Confirmo%20mi%20asistencia%20a%20la%20cena%20de%20compromiso%20de%20Huascar%20y%20Huayra.%20🎉" target="_blank" class="block w-full btn-primary rounded-full px-6 py-3 text-sm uppercase tracking-wider font-medium shadow-md text-center">
+                    Confirmar Asistencia
+                </a>
+            </div>
+        </div>
+
+        <!-- Decoración Inferior -->
+        <svg class="decoration-bottom" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,50 Q50,40 100,80 T200,60" fill="none" stroke="url(#silverGrad)" stroke-width="4" opacity="0.6"/>
+            <g fill="#9db2a9" opacity="0.8">
+                <circle cx="40" cy="30" r="15" />
+                <circle cx="75" cy="45" r="18" />
+                <circle cx="110" cy="70" r="16" />
+                <circle cx="50" cy="70" r="14" fill="#8aa3a3" />
+            </g>
+        </svg>
+
+    </div>
+
+</body>
+</html>
